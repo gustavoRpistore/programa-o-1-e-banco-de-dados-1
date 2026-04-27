@@ -1,0 +1,57 @@
+
+              pessoa
+
+gerente       diretor      operador
+
+
+
+reutilização de código 
+
+e quarta chave do paradigma orientado a objetos
+
+1 identificar as classes
+
+2 separar as responsabilidades 
+
+3 estabelecer relacionamentos
+
+4 aproveitar da reutilização 
+
+envolve o processo de extrair as especificações em comum entre as classes 
+
+processo de contrução de classes reutilizaveis e componentes 
+
+definir interfaces
+
+////////////////////////////// tecnica de reaproveitamento /////////////////////////////////
+
+1 colaboração/composição
+2 herança
+3 interfaces 
+5 copiar/colar 
+
+////////////////////////// segredo da reusabilidade de software ////////////////////////////////
+
+construa uma unica vez.
+teste
+reutilize a classe, componente ou interface
+atualize em apenas um local
+
+///////// vantagens /////////////
+
+reduz a quantidade de codigo
+reduz custo
+reduz tempo de desenvolvimento
+reduz bugs
+
+                      //////////////////heranças//////////
+                
+
+                                   customer
+
+
+business customer             residential custmoer          educator customer 
+
+
+
+
